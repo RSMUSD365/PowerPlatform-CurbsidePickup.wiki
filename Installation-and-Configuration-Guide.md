@@ -132,10 +132,22 @@
 ![Configure teams action](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/53_2020-06-17%2014_49_47-Edit%20your%20flow%20_%20Power%20Automate.png)
    * Save, run flow checker to ensure 0 errors or warnings, and click the back arrow
 ![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/54_2020-06-17%2014_50_56-Edit%20your%20flow%20_%20Power%20Automate.png)
-  * Click 'Turn on' and ensure that the flow turns on                                       
+   * Click 'Turn on' and ensure that the flow turns on                                       
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/55_2020-06-17%2014_51_47-Edit%20your%20flow%20_%20Power%20Automate.png)
 ![Turn on confirmation](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/56_2020-06-17%2014_52_23-Edit%20your%20flow%20_%20Power%20Automate.png)
- 
+### 5. Embed Canvas App in Microsoft Teams
+   * Navigate to teams.microsoft.com and click 'Join or create a team' to create a team for Curbside Pickup                          
+![Join or create a team](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/57_2020-06-17%2016_12_09-General%20(RSM%20RVM)%20_%20Microsoft%20Teams.png)
+   * In the general channel, click the plus icon                       
+![Plus icon](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/58_2020-06-17%2016_13_29-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
+   * Search for "PowerApps" and click the PowerApps tab                         
+![Powerapps tab](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/59_2020-06-17%2016_15_02-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
+   * Click 'Add'                                                                     
+![Add](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/60_2020-06-17%2016_15_40-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
+   * Search "Curbside Pick-Up App", select the app that was just installed into your environment, and click 'Save'
+![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/61_2020-06-17%2016_18_35-.png)
+![Embedded app](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/62_2020-06-17%2016_20_42-.png)
+
 
 
 
