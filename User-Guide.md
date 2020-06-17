@@ -32,3 +32,4 @@
 * The store manager, Laura, looks at the Power BI dashboard embedded in the app to see real time information on average fulfillment times, orders, arrivals, and customer feedback to make staffing and resource allocation decisions.
 
 ## Technology
+![This is an image of the technology featured in the Power Platform Curbside Pickup App.](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/Power%20Platform%20Curbside%20Pickup%20Technology.png)
