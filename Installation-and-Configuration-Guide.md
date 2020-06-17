@@ -8,92 +8,102 @@
 * Microsoft Dynamics 365 Sales Professional
 
 ## Power App Installation and Configuration Instructions
- 1. ### Ensure your CDS environment has Sales Professional installed
- 1. ### Download the CurbsidePickup_1_6_managed.zip file from GitHub
- 1. ### Install the solution into your environment
-      * Navigate to make.powerapps.com
-      * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
+### 1. Install the solution into your environment
+   * Download the CurbsidePickup_1_6_managed.zip file from GitHub
+   * Navigate to make.powerapps.com
+   * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
-      * Click 'Choose File'
-      * Select the CurbsidePickup_1_6_managed.zip file
-      * Click 'Next'                                                                                                                      
+   * Click 'Choose File'
+   * Select the CurbsidePickup_1_6_managed.zip file
+   * Click 'Next'                                                                                                                      
    ![Choose File and Next](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/2_2020-06-16%2017_06_57-Window.png)  
-      * Click 'Next'
-      * Click 'Import'                                                                   
+   * Click 'Next'
+   * Click 'Import'                                                                   
    ![Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/3_2020-06-16%2017_09_31-Window.png)
-      * Click 'Close'
-      * The import will complete with two warnings. These will be addressed in the next section                   
+   * Click 'Close'
+   * The import will complete with two warnings. These will be addressed in the next section                   
    ![Close](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/4_2020-06-16%2017_18_11-Window.png)
-1. ### Configure connections for flow
-      * Navigate to make.powerapps.com
-      * Click 'Solutions'
-      * Select the Curbside Pickup solution
-      * Click 'Edit'                                                         
+### 2. Configure connections for flow
+   * Navigate to make.powerapps.com
+   * Click 'Solutions'
+   * Select the Curbside Pickup solution
+   * Click 'Edit'                                                         
 ![Solutions, Curbside Pickup, Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/5_2020-06-16%2017_24_07-Window.png)
-      * Select 'Order Created' and click on the name to open                   
+   * Select 'Order Created' and click on the name to open                   
 ![Select Order Created](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/6_2020-06-16%2017_27_14-Window.png)
-      * Click 'Edit'                                                                
+   * Click 'Edit'                                                                
 ![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/7_2020-06-16%2017_29_19-Window.png)
-      * Click action 1 and 4 to expand                                                   
+   * Click action 1 and 4 to expand                                                   
 ![Numbered Actions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/15_2020-06-16%2019_20_07-Window.png)
-      * Click 'Add new connection'                                 
+   * Click 'Add new connection'                                 
 ![Add new connection](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/9_2020-06-16%2017_40_46-Window.png)
-      * Click 'Sign in' and sign in with admin credentials                                             
+   * Click 'Sign in' and sign in with admin credentials                                             
 ![Sign in](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/10_2020-06-16%2017_44_18-Window.png)
-      * Click action 2 to expand
-      * Configure 'Interval' and 'Time unit' to set the estimated pickup time. This will be the amount of time added on to when the order is created                                                                      
+   * Click action 2 to expand
+   * Configure 'Interval' and 'Time unit' to set the estimated pickup time. This will be the amount of time added on to when the order is created                                                                      
 ![Add to time](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/11_2020-06-16%2017_48_09-Window.png)
-      * Click action 3 to expand
-      * Configure 'Destination time zone' to be your time zone                                
+   * Click action 3 to expand
+   * Configure 'Destination time zone' to be your time zone                                
 ![Destination time zone](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/16_2020-06-16%2019_21_54-Window.png)
-      * Click action 5 to expand
-      * Repeat steps for actions 1 and 4, but sign in with an account to be used for sending emails
-      * Click 'Flow checker' and ensure there are 0 errors or warnings, click 'Save', then click the back arrow                        
+   * Click action 5 to expand
+   * Repeat steps for actions 1 and 4, but sign in with an account to be used for sending emails
+   * Click 'Flow checker' and ensure there are 0 errors or warnings, click 'Save', then click the back arrow                        
 ![Flow checker](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/19_2020-06-16%2019_31_23-Window.png)
-      * Click 'Turn on'.                                                                                                     
+   * Click 'Turn on'.                                                                                                     
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/14_2020-06-16%2018_45_12-Window.png)
 ![Flow on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/20_2020-06-16%2019_36_51-Window.png)
-      * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
-      * Return to the tab with the Curbside Pickup solution open, select 'Order Updated' and click on the name to open
+   * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
+   * Return to the tab with the Curbside Pickup solution open, select 'Order Updated' and click on the name to open
 ![Order updated](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/21_2020-06-16%2019_45_48-Window.png)
-      * Click 'Edit'                                                              
+   * Click 'Edit'                                                              
 ![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/22_2020-06-16%2019_49_50-Window.png)
-      * Click action 2 to expand                                          
+   * Click action 2 to expand                                          
 ![Expand action 2](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/23_2020-06-16%2019_51_06-Window.png)
-      * Click action 3 and 4 to expand                                                   
+   * Click action 3 and 4 to expand                                                   
 ![Click action 3 and 4](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/24_2020-06-16%2019_52_47-Window.png)
-      * Sign in with admin credentials for action 1
-      * Sign in with email credentials for actions 5 and 6
+   * Sign in with admin credentials for action 1
+   * Sign in with email credentials for actions 5 and 6
 ![Sign in](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/25_2020-06-16%2019_54_58-Window.png)
-      * Click 'Flow checker' and ensure there are 0 errors or warnings, click 'Save', then click the back arrow
+   * Click 'Flow checker' and ensure there are 0 errors or warnings, click 'Save', then click the back arrow
 ![Back arrow](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/26_2020-06-16%2019_57_31-Window.png)
-      * Click 'Turn on'                                                      
+   * Click 'Turn on'                                                      
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/27_2020-06-16%2019_58_53-Window.png)
 ![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/28_2020-06-16%2019_59_55-Window.png)
-      * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
-1. ### Install Power BI
-      * Download the CurbsidePickupPowerBI.pbix file from GitHub
-      * Double click the file to open in Power BI Desktop, and select 'Transform data'         
+   * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
+### 3. Install Power BI
+   * Download the CurbsidePickupPowerBI.pbix file from GitHub
+   * Double click the file to open in Power BI Desktop, and select 'Transform data'         
 ![Transform data](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/29_2020-06-16%2020_29_05-Window.png)
-      * Select the URL query, and paste your environments URL into the Current Value box    
+   * Select the URL query, and paste your environments URL into the Current Value box    
 ![URL](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/30_2020-06-16%2020_30_13-Window.png)
-      * Select the SalesOrder query and click 'Edit credentials'                        
+   * Select the SalesOrder query and click 'Edit credentials'                        
 ![Edit credentials](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/31_2020-06-16%2020_33_47-Window.png)
-      * Sign in with your admin credentials, then click 'Close and apply'            
+   * Sign in with your admin credentials, then click 'Close and apply'            
 ![Close and apply](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/33_2020-06-16%2020_36_20-Window.png)
-      * Click 'Publish' and select a workspace                                 
+   * Click 'Publish' and select a workspace                                 
 ![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/34_2020-06-16%2020_38_38-Window.png)
-      * Navigate to app.powerbi.com, select the workspace you just published to, and click 'Reports'
-      * Click the CurbsidePickupPowerBI report to open, then click 'Pin a live Page'                       
+   * Navigate to app.powerbi.com, select the workspace you just published to, and click 'Reports'
+   * Click the CurbsidePickupPowerBI report to open, then click 'Pin a live Page'                       
 ![Pin a live page](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/35_2020-06-17%2006_57_44-Window.png)
-      * Create or select a dashboard to pin the report to. 
-      * In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.                                               
+   * Create or select a dashboard to pin the report to. 
+   * In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.                                               
 ![Refresh frequency](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/37_2020-06-17%2007_01_40-Window.png)
-      * In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile  
-      * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step) 
-      * Resize the Power BI tile to take up the desired amount of room on the screen  
-1. ### Install Virtual Agent
-
+   * In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile  
+   * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step) 
+   * Resize the Power BI tile to take up the desired amount of room on the screen  
+### 4. Install Virtual Agent
+   * Download the Virtual Agent file from GitHub
+   * Navigate to make.powerapps.com
+   * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
+   ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
+   * Click 'Choose File'
+   * Select the Virtual Agent file
+   * Click 'Next'                                                                                                                      
+   ![Choose File and Next](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/2_2020-06-16%2017_06_57-Window.png)  
+   * Click 'Next'
+   * Click 'Import'                                                                   
+   ![Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/3_2020-06-16%2017_09_31-Window.png)
+   * Click 'Close'
 
 
 
