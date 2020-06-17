@@ -134,7 +134,7 @@
 ![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/54_2020-06-17%2014_50_56-Edit%20your%20flow%20_%20Power%20Automate.png)
   * Click 'Turn on' and ensure that the flow turns on                                       
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/55_2020-06-17%2014_51_47-Edit%20your%20flow%20_%20Power%20Automate.png)
-![Turn on confirmation](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/56_2020-06-17%2014_52_2)
+![Turn on confirmation](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/56_2020-06-17%2014_52_23-Edit%20your%20flow%20_%20Power%20Automate.png)
  
 
 
