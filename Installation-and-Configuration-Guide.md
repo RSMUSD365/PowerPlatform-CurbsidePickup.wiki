@@ -71,6 +71,7 @@
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/27_2020-06-16%2019_58_53-Window.png)
 ![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/28_2020-06-16%2019_59_55-Window.png)
       * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
+1. ### Install Power BI
 
 
 
