@@ -12,11 +12,11 @@
  1. ### Download the CurbsidePickup_1_6_managed.zip file from GitHub
  1. ### Install the solution into your environment
       * Navigate to make.powerapps.com
-      * Click 'Solutions' in the left pane, and then click 'Import' in the top pane
+      * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
       * Click 'Choose File'
       * Select the CurbsidePickup_1_6_managed.zip file
-      * Click 'Next'                                                                       
+      * Click 'Next'                                                                                                                      
    ![Choose File and Next](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/2_2020-06-16%2017_06_57-Window.png)  
       * Click 'Next'
       * Click 'Import'                                                                   
@@ -84,9 +84,11 @@
       * Click 'Publish' and select a workspace                                 
 ![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/34_2020-06-16%2020_38_38-Window.png)
       * Navigate to app.powerbi.com, select the workspace you just published to, and click 'Reports'
-      * Click the CurbsidePickupPowerBI report to open, then click 'Pin a live Page'
+      * Click the CurbsidePickupPowerBI report to open, then click 'Pin a live Page'                       
+![Pin a live page](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/35_2020-06-17%2006_57_44-Window.png)
       * Create or select a dashboard to pin the report to. 
-      * In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply. 
+      * In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.                                               
+![Refresh frequency](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/37_2020-06-17%2007_01_40-Window.png)
       * In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile  
       * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step) 
       * Resize the Power BI tile to take up the desired amount of room on the screen  
