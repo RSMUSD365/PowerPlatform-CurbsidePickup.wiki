@@ -122,7 +122,20 @@
    * Click 'Import'                                                                   
    ![Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/3_2020-06-16%2017_09_31-Window.png)
    * Click 'Close'
-
+   * Navigate back to solutions, select 'Curbside Chatbot' and click 'Edit'          
+![Edit virtual agent](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/48_2020-06-17%2014_33_22-Power%20Apps.png)
+   * Scroll down to select 'Notify Agent' and click 'Edit'
+![Edit notify agent](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/49_2020-06-17%2014_38_21-Power%20Apps.png)
+   * Sign in with admin credentials for actions 1, 2, and 3                         
+![Sign in](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/50_2020-06-17%2014_39_27-Edit%20your%20flow%20_%20Power%20Automate.png)
+   * Configure action 3 setting 'Recipient' to be the email address that store employees will use to access Microsoft Teams                                                                               
+![Configure teams action](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/53_2020-06-17%2014_49_47-Edit%20your%20flow%20_%20Power%20Automate.png)
+   * Save, run flow checker to ensure 0 errors or warnings, and click the back arrow
+![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/54_2020-06-17%2014_50_56-Edit%20your%20flow%20_%20Power%20Automate.png)
+  * Click 'Turn on' and ensure that the flow turns on                                       
+![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/55_2020-06-17%2014_51_47-Edit%20your%20flow%20_%20Power%20Automate.png)
+![Turn on confirmation](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/56_2020-06-17%2014_52_2)
+ 
 
 
 
