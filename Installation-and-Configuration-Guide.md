@@ -5,7 +5,7 @@
 * Microsoft Power BI
 * Microsoft Teams
 * Microsoft Virtual Agent
-* Microsoft Dynamics 365 Sales Professional
+* Microsoft Dynamics 365 for Sales
 
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
