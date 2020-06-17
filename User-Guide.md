@@ -7,7 +7,7 @@
 
 [Scenarios](#scenarios)
 
-[Customer Pickup Tablet Application](#customer-pickup-tablet-application)
+[Customer Pickup - Tablet Application](#customer-pickup-tablet-application)
 
 [Pack order](#pack-order)
 
@@ -33,3 +33,20 @@
 
 ## Technology
 ![This is an image of the technology featured in the Power Platform Curbside Pickup App.](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/Power%20Platform%20Curbside%20Pickup%20Technology.png)
+
+### Scenarios
+## Customer Pickup - Tablet Application
+### Pack order
+1.	Open up the Teams Power App 
+..*Navigation path: Open Microsoft Teams > Teams icon > Curbside Pickup team > Curbside Pickup App tab
+
+2.	View the default “Received orders” and click the Refresh icon
+
+3.	Select order in the “Received orders” and click the “Pack order” button
+
+4.	Confirm that the order has a pickup time, order number, and item(s)
+
+5.	Select the checkbox by each item once it has been picked or select “Select all” checkbox, then click the “Confirm” button
+
+6.	View the order that has been packed
+..*Navigation path: “Packed orders” in dropdown
