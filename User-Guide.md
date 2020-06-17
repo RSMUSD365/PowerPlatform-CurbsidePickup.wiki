@@ -17,6 +17,8 @@
 
 [Cannot locate customer after customer arrives](#cannot-locate-customer-after-customer-arrives)
 
+[Customer arrives but has not checked in with Virtual Agent](#customer-arrives-but-has-not-checked-in-with-virtual-agent)
+
 ## Objective
 * To provide retail employees an easy and efficient way to manage orders, interface with customers, hand-off orders, and communicate cross-functionally
 * Use Power BI to enable businesses to allocate and staff employees effectively and capture customer feedback 
@@ -90,3 +92,64 @@
 12. After the order has been delivered, use Outlook to view the most recently received email, containing a thank you message
 
 ### Deliver order after customer arrives
+1. Open up Microsoft Teams and view the Virtual Agent notification indicating that the customer has arrived 
+  * Navigation path: Open Microsoft Teams > Chat > Flow	
+
+
+2. Using the Power App view orders for customers that have arrived
+  * Navigation path: Teams icon > Curbside Pickup team > Curbside Pickup App tab > Select “Customer has arrived” in drop-down 
+
+
+3. Select the order that matches the customer name and order number in the flow notification
+
+4. Click the “Delivered” button
+
+5. Click the “Confirm” button to confirm this action, order will disappear
+
+### Cannot locate customer after customer arrives
+1. Open up Microsoft Teams and view the Virtual Agent notification indicating that the customer has arrived 
+  * Navigation path: Open Microsoft Teams > Chat > Flow	
+
+
+2. Using the Power App view orders for customers that cannot be located
+  * Navigation path: Teams icon > Curbside Pickup team > Curbside Pickup App tab > Select “Customer has arrived” in drop-down 
+
+
+3. Select the order that matches the customer name and order number in the flow notification
+
+4. Click the “Cannot locate” button
+
+5. Click the “Confirm” button to confirm this action
+  * Click the “Call” button to speak with the customer and find their location
+
+
+6. After locating the customer, view orders that were marked as “Cannot locate”
+  * Navigation path: “Cannot locate” in drop-down 
+
+
+7. Click the order that matches the customer name and order number
+
+8. Click the “Delivered” button
+
+9. Click the “Confirm” button
+
+### Customer arrives but has not checked in with Virtual Agent
+1. Using the Power App view orders that are ready for the customer to pickup
+  * Navigation path: Teams icon > Curbside Pickup team > Curbside Pickup App tab > Select “Packed orders” in drop-down 
+
+
+2. Select the order that matches the customer name and order number
+
+3. Click the “Arrived” button
+
+4. Click the “Confirm” button to confirm this action
+
+5. After confirming that the customer has arrived, view orders that were marked as “Customer has arrived”
+  * Navigation path: “Customer has arrived” in drop-down 
+
+6. Click the order that matches the customer name and order number
+
+7. Click the “Delivered” button
+
+8. Click the “Confirm” button
+
