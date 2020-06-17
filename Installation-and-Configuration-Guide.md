@@ -9,13 +9,13 @@
 
 ## Power App Installation and Configuration Instructions
  1. ### Ensure your CDS environment has Sales Professional installed
- 1. ### Download the CurbsidePickup_1_5_managed.zip file from GitHub
+ 1. ### Download the CurbsidePickup_1_6_managed.zip file from GitHub
  1. ### Install the solution into your environment
       * Navigate to make.powerapps.com
       * Click 'Solutions' in the left pane, and then click 'Import' in the top pane
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
       * Click 'Choose File'
-      * Select the CurbsidePickup_1_5_managed.zip file
+      * Select the CurbsidePickup_1_6_managed.zip file
       * Click 'Next'                                                                       
    ![Choose File and Next](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/2_2020-06-16%2017_06_57-Window.png)  
       * Click 'Next'
@@ -90,6 +90,8 @@
       * In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile  
       * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step) 
       * Resize the Power BI tile to take up the desired amount of room on the screen  
+1. ### Install Virtual Agent
+
 
 
 
