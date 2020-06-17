@@ -57,7 +57,7 @@
 
 ### Customer email
 1. Open up Outlook and view the most recently received email
-  * Confirm that the email has a customer name, pickup time, and order number
+   * Confirm that the email has a customer name, pickup time, and order number
   * Note that a link to Microsoft Virtual Agent is included
 
 
