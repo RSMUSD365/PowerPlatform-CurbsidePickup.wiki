@@ -72,6 +72,25 @@
 ![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/28_2020-06-16%2019_59_55-Window.png)
       * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
 1. ### Install Power BI
+      * Download the CurbsidePickupPowerBI.pbix file from GitHub
+      * Double click the file to open in Power BI Desktop, and select 'Transform data'         
+![Transform data](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/29_2020-06-16%2020_29_05-Window.png)
+      * Select the URL query, and paste your environments URL into the Current Value box    
+![URL](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/30_2020-06-16%2020_30_13-Window.png)
+      * Select the SalesOrder query and click 'Edit credentials'                        
+![Edit credentials](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/31_2020-06-16%2020_33_47-Window.png)
+      * Sign in with your admin credentials, then click 'Close and apply'            
+![Close and apply](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/33_2020-06-16%2020_36_20-Window.png)
+      * Click 'Publish' and select a workspace                                 
+![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/34_2020-06-16%2020_38_38-Window.png)
+      * Navigate to app.powerbi.com, select the workspace you just published to, and click 'Reports'
+      * Click the CurbsidePickupPowerBI report to open, then click 'Pin a live Page'
+      * Create or select a dashboard to pin the report to. 
+      * In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply. 
+      * In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile  
+      * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step) 
+      * Resize the Power BI tile to take up the desired amount of room on the screen  
+
 
 
 
