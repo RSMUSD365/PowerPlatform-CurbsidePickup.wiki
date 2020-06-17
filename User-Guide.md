@@ -84,7 +84,7 @@
 9. Virtual Agent will then prompt if you would like to have the order handed off, or if it would be better to be placed in the trunk
 
 10. Click the button for “Place in Trunk” or “Deliver Directly”
-   * The VA will thank you, then ask you to rate your experience
+    * The VA will thank you, then ask you to rate your experience
 
 
 11. Rate your experience by entering in a number from 1 to 5.
