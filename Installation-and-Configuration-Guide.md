@@ -88,9 +88,24 @@
    * Create or select a dashboard to pin the report to. 
    * In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.                                               
 ![Refresh frequency](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/37_2020-06-17%2007_01_40-Window.png)
-   * In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile  
-   * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step) 
-   * Resize the Power BI tile to take up the desired amount of room on the screen  
+   * Navigate to the solution. Select 'Curbside Pick-Up App' and click the name to open
+![Open canvas app](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/38_2020-06-17%2012_45_36-Window.png) 
+   * Click 'Edit'                                                          
+![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/39_2020-06-17%2012_47_08-Window.png)
+   * Expand 'Power BI Screen', Select 'PowerBI1', click the ellipses, and click 'Delete'
+![Delete powerbi](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/40_2020-06-17%2012_49_57-Window.png)  
+   * Click 'Insert', 'Charts', 'Power BI tile'
+![Insert powerbi](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/41_2020-06-17%2012_51_19-Window.png)
+   * In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step)                                                                
+![Connect powerbi](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/42_2020-06-17%2012_52_39-Window.png)
+   * Send the Power BI tile to the back of the screen, and resize to fill the screen
+![Send to back and resize](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/43_2020-06-17%2012_54_21-Window.png)
+   * Click 'File'                                    
+![File](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/44_2020-06-17%2012_56_07-Window.png)               
+   * Click 'Save'                                         
+![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/45_2020-06-17%2012_56_49-Window.png)
+   * Click 'Publish'                                        
+![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/46_2020-06-17%2012_57_21-Window.png)                                                                  
 ### 4. Install Virtual Agent
    * Download the Virtual Agent file from GitHub
    * Navigate to make.powerapps.com
