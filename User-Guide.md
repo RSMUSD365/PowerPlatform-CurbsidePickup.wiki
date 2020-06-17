@@ -7,7 +7,7 @@
 
 [Scenarios](#scenarios)
 
-[Customer Pickup - Tablet Application](#customer-pickup-tablet-application)
+[Customer Pickup Tablet Application](#customer-pickup-tablet-application)
 
 [Pack order](#pack-order)
 
@@ -34,19 +34,53 @@
 ## Technology
 ![This is an image of the technology featured in the Power Platform Curbside Pickup App.](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/Power%20Platform%20Curbside%20Pickup%20Technology.png)
 
-### Scenarios
-## Customer Pickup - Tablet Application
+## Scenarios
+## Customer Pickup Tablet Application
 ### Pack order
-1.	Open up the Teams Power App 
-..*Navigation path: Open Microsoft Teams > Teams icon > Curbside Pickup team > Curbside Pickup App tab
+1. Open up the Teams Power App 
+..* Navigation path: Open Microsoft Teams > Teams icon > Curbside Pickup team > Curbside Pickup App tab
 
-2.	View the default “Received orders” and click the Refresh icon
+2. View the default “Received orders” and click the Refresh icon
 
-3.	Select order in the “Received orders” and click the “Pack order” button
+3. Select order in the “Received orders” and click the “Pack order” button
 
-4.	Confirm that the order has a pickup time, order number, and item(s)
+4. Confirm that the order has a pickup time, order number, and item(s)
 
-5.	Select the checkbox by each item once it has been picked or select “Select all” checkbox, then click the “Confirm” button
+5. Select the checkbox by each item once it has been picked or select “Select all” checkbox, then click the “Confirm” button
 
-6.	View the order that has been packed
-..*Navigation path: “Packed orders” in dropdown
+6. View the order that has been packed
+..* Navigation path: “Packed orders” in drop-down
+
+### Customer email
+1. Open up Outlook and view the most recently received email
+..* Confirm that the email has a customer name, pickup time, and order number
+..* Note that a link to Microsoft Virtual Agent is included
+
+2. Click the Virtual Agent link to open a chat
+
+3. Follow the prompts and type in “I am here”
+
+4. VA will ask your phone number: Find the phone number that is associated with the order that was just inputted
+..* It will display the order number that is associated with that phone number
+
+5. Confirm in the email that the order number matches
+..* Answer with “Yes” if the order number is correct
+..* Answer with “No” if the order number is incorrect
+..1 VA will then prompt you for the correct order number. Simply copy and paste the order number from the email
+
+6. VA will prompt for the color and make of the car after the order number is confirmed
+
+7. Enter any color and make of a car
+
+8. When it prompts for a spot number, enter a single integer
+
+9. Virtual Agent will then prompt if you would like to have the order handed off, or if it would be better to be placed in the trunk
+
+10. Click the button for “Place in Trunk” or “Deliver Directly”
+..* The VA will thank you, then ask you to rate your experience
+
+11. Rate your experience by entering in a number from 1 to 5.
+
+12. After the order has been delivered, use Outlook to view the most recently received email, containing a thank you message
+
+### Deliver order after customer arrives
