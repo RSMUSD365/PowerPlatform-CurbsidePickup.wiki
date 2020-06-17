@@ -108,7 +108,10 @@
 ![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/46_2020-06-17%2012_57_21-Window.png)                                                                  
 ### 4. Install Virtual Agent
    * Download the Virtual Agent file from GitHub
-   * Navigate to make.powerapps.com
+   * Navigate to powerva.microsoft.com
+   * Create a new bot with any name. This will install the required dependencies into your environment          
+![Create bot](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/47_2020-06-17%2013_31_09-.png)
+   * After the bot is created, navigate to make.powerapps.com
    * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
    * Click 'Choose File'
