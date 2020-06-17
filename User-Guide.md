@@ -7,17 +7,17 @@
 
 [Scenarios](#scenarios)
 
-  * [Customer Pickup Tablet Application](#customer-pickup-tablet-application)
+  1. [Customer Pickup Tablet Application](#customer-pickup-tablet-application)
 
-  * [Pack order](#pack-order)
+  2. [Pack order](#pack-order)
 
-  * [Customer email](#customer-email)
+  3. [Customer email](#customer-email)
 
-  * [Deliver order after customer arrives](#deliver-order-after-customer-arrives)
+  4. [Deliver order after customer arrives](#deliver-order-after-customer-arrives)
 
-  * [Cannot locate customer after customer arrives](#cannot-locate-customer-after-customer-arrives)
+  5. [Cannot locate customer after customer arrives](#cannot-locate-customer-after-customer-arrives)
 
-  * [Customer arrives but has not checked in with Virtual Agent](#customer-arrives-but-has-not-checked-in-with-virtual-agent)
+  6. [Customer arrives but has not checked in with Virtual Agent](#customer-arrives-but-has-not-checked-in-with-virtual-agent)
 
 ## Objective
 * To provide retail employees an easy and efficient way to manage orders, interface with customers, hand-off orders, and communicate cross-functionally
