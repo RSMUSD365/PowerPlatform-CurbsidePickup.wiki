@@ -34,7 +34,7 @@
 ![Select Order Created](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/6_2020-06-16%2017_27_14-Window.png)
       * Click 'Edit'                                                                
 ![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/7_2020-06-16%2017_29_19-Window.png)
-      * Click action 1 and 4 to expand.                                                   
+      * Click action 1 and 4 to expand                                                   
 ![Numbered Actions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/15_2020-06-16%2019_20_07-Window.png)
       * Click 'Add new connection'                                 
 ![Add new connection](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/9_2020-06-16%2017_40_46-Window.png)
@@ -53,10 +53,24 @@
       * Click 'Turn on'.                                                                                                     
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/14_2020-06-16%2018_45_12-Window.png)
 ![Flow on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/20_2020-06-16%2019_36_51-Window.png)
-      * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow.
-
-
-
+      * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
+      * Return to the tab with the Curbside Pickup solution open, select 'Order Updated' and click on the name to open
+![Order updated](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/21_2020-06-16%2019_45_48-Window.png)
+      * Click 'Edit'                                                              
+![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/22_2020-06-16%2019_49_50-Window.png)
+      * Click action 2 to expand                                          
+![Expand action 2](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/23_2020-06-16%2019_51_06-Window.png)
+      * Click action 3 and 4 to expand                                                   
+![Click action 3 and 4](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/24_2020-06-16%2019_52_47-Window.png)
+      * Sign in with admin credentials for action 1
+      * Sign in with email credentials for actions 5 and 6
+![Sign in](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/25_2020-06-16%2019_54_58-Window.png)
+      * Click 'Flow checker' and ensure there are 0 errors or warnings, click 'Save', then click the back arrow
+![Back arrow](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/26_2020-06-16%2019_57_31-Window.png)
+      * Click 'Turn on'                                                      
+![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/27_2020-06-16%2019_58_53-Window.png)
+![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/28_2020-06-16%2019_59_55-Window.png)
+      * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
 
 
 
