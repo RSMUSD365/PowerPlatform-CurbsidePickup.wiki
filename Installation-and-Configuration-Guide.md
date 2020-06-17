@@ -144,7 +144,7 @@
 ![Powerapps tab](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/59_2020-06-17%2016_15_02-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
    * Click 'Add'                                                                     
 ![Add](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/60_2020-06-17%2016_15_40-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
-   * Search "Curbside Pick-Up App", select the app that was just installed into your environment, and click 'Save'
+   * Search "Curbside Pick-Up App", select the app that was just installed into your environment, and click 'Save'           
 ![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/61_2020-06-17%2016_18_35-.png)
 ![Embedded app](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/62_2020-06-17%2016_20_42-.png)
 
