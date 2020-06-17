@@ -1,12 +1,20 @@
 ##### Table of Contents  
 [Objective](#objective) 
+
 [Scenario](#scenario) 
+
 [Technology](#technology)
+
 [Scenarios](#scenarios)
+
 [Customer Pickup Tablet Application](#customer-pickup-tablet-application)
+
 [Pack order](#pack-order)
+
 [Customer email](#customer-email)
+
 [Deliver order after customer arrives](#deliver-order-after-customer-arrives)
+
 [Cannot locate customer after customer arrives](#cannot-locate-customer-after-customer-arrives)
 
 ## Objective
