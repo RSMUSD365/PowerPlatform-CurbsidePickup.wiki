@@ -120,7 +120,7 @@
    ![Choose File and Next](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/2_2020-06-16%2017_06_57-Window.png)  
    * Click 'Next'
    * Click 'Import'                                                                   
-   ![Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/3_2020-06-16%2017_09_31-Window.png)
+   ![Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/63_2020-06-18%2008_36_24-Import%20Solution%20-%20Copy.png)
    * Click 'Close'
    * Navigate back to solutions, select 'Curbside Chatbot' and click 'Edit'          
 ![Edit virtual agent](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/48_2020-06-17%2014_33_22-Power%20Apps.png)
@@ -135,6 +135,36 @@
    * Click 'Turn on' and ensure that the flow turns on                                       
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/55_2020-06-17%2014_51_47-Edit%20your%20flow%20_%20Power%20Automate.png)
 ![Turn on confirmation](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/56_2020-06-17%2014_52_23-Edit%20your%20flow%20_%20Power%20Automate.png)
+   * Navigate back to the 'Curbside Chatbot' solution, select 'Power Virtual Agents Flow Template' and click 'Edit'
+![Edit flow template](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/65_2020-06-18%2008_41_24-Power%20Apps%20-%20Copy.png)
+   * Sign in with admin credentials for action 1 and expand action 2                  
+![Sign in and expand](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/66_2020-06-18%2008_42_40-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
+   * Sign in with admin credentials for action 3                                  
+![Sign in](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/67_2020-06-18%2008_44_17-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
+   * Click 'Save', run the flow checker to ensure 0 errors or warnings, and click the back arrow
+![Save, flow checker, back arrow](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/68_2020-06-18%2008_45_39-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
+   * Click 'Turn on' and ensure that the flow turns on                        
+![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/69_2020-06-18%2008_46_39-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
+![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/70_2020-06-18%2008_47_08-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
+   * Navigate to [powerva.microsoft.com](powerva.microsoft.com) and select the 'Curbside Pick Up (US)' bot that was just installed into your environment                                                         
+![Select bot](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/71_2020-06-18%2008_49_15-Power%20Virtual%20Agents%20-%20Home%20-%20Copy.png) 
+   * Click 'Publish' in the left pane and click 'Publish'                                   
+![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/72_2020-06-18%2008_50_25-Power%20Virtual%20Agents%20-%20Publish%20-%20Copy.png)
+![Confirm publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/74_2020-06-18%2008_51_46-Power%20Virtual%20Agents%20-%20Publish%20-%20Copy.png)
+   * Click 'Manage' to expand, click 'Channels', and click 'Custom website'           
+![Custom website](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/75_2020-06-18%2008_52_22-Power%20Virtual%20Agents%20-%20Channels%20-%20Copy.png)
+   * Copy the URL in between the quotes                                     
+![Copy URL](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/76_2020-06-18%2008_53_19-Power%20Virtual%20Agents%20-%20Channels%20-%20Copy.png)
+   * Navigate back to the 'Curbside Pickup' solution, select 'Order Updated' and click the name to open
+![Open order updated](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/77_2020-06-18%2008_55_38-Power%20Apps.png)
+   * Click 'Edit'                                                                    
+![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/78_2020-06-18%2008_57_37-Manage%20your%20flows%20_%20Microsoft%20Power%20Automate.png)
+   * Click actions 2, 3, and 4 to expand                              
+![Expand](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/81_2020-06-18%2009_00_30-Edit%20your%20flow%20_%20Power%20Automate.png)
+   * Scroll down to the bottom of the email and paste the bots URL in between the quotes            
+![Paste URL](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/82_2020-06-18%2009_01_44-Edit%20your%20flow%20_%20Power%20Automate.png)
+   * Click 'Save'                                                             
+![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/83_2020-06-18%2009_03_41-Edit%20your%20flow%20_%20Power%20Automate.png)
 ### 5. Embed Canvas App in Microsoft Teams
    * Navigate to [teams.microsoft.com](teams.microsoft.com) and click 'Join or create a team' to create a team for Curbside Pickup                          
 ![Join or create a team](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/57_2020-06-17%2016_12_09-General%20(RSM%20RVM)%20_%20Microsoft%20Teams.png)
