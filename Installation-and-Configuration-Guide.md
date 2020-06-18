@@ -9,8 +9,8 @@
 
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
-   * Download the CurbsidePickup_1_6_managed.zip file from GitHub
-   * Navigate to make.powerapps.com
+   * Download the [CurbsidePickup_1_6_managed.zip](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsideChatbot_1_0_0_2.zip) file from GitHub
+   * Navigate to [make.powerapps.com](make.powerapps.com)
    * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
    * Click 'Choose File'
@@ -24,7 +24,7 @@
    * The import will complete with two warnings. These will be addressed in the next section                   
    ![Close](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/4_2020-06-16%2017_18_11-Window.png)
 ### 2. Configure connections for flow
-   * Navigate to make.powerapps.com
+   * Navigate to [make.powerapps.com](make.powerapps.com)
    * Click 'Solutions'
    * Select the Curbside Pickup solution
    * Click 'Edit'                                                         
@@ -71,7 +71,7 @@
 ![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/28_2020-06-16%2019_59_55-Window.png)
    * If you receive an error, repeat the above steps and ensure that you click 'Save' before clicking the back arrow
 ### 3. Install Power BI
-   * Download the CurbsidePickupPowerBI.pbix file from GitHub
+   * Download the [CurbsidePickupPowerBI.pbix](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsidePickupPowerBI.pbix) file from GitHub
    * Double click the file to open in Power BI Desktop, and select 'Transform data'         
 ![Transform data](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/29_2020-06-16%2020_29_05-Window.png)
    * Select the URL query, and paste your environments URL into the Current Value box    
@@ -107,8 +107,8 @@
    * Click 'Publish'                                        
 ![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/46_2020-06-17%2012_57_21-Window.png)                                                                  
 ### 4. Install Virtual Agent
-   * Download the Virtual Agent file from GitHub
-   * Navigate to powerva.microsoft.com
+   * Download the [CurbsideChatbot_1_0_0_2.zip](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsideChatbot_1_0_0_2.zip) from GitHub
+   * Navigate to [powerva.microsoft.com](powerva.microsoft.com)
    * Create a new bot with any name. This will install the required dependencies into your environment          
 ![Create bot](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/47_2020-06-17%2013_31_09-.png)
    * After the bot is created, navigate to make.powerapps.com
