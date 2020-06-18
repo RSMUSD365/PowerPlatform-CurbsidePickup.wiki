@@ -136,7 +136,7 @@
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/55_2020-06-17%2014_51_47-Edit%20your%20flow%20_%20Power%20Automate.png)
 ![Turn on confirmation](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/56_2020-06-17%2014_52_23-Edit%20your%20flow%20_%20Power%20Automate.png)
 ### 5. Embed Canvas App in Microsoft Teams
-   * Navigate to teams.microsoft.com and click 'Join or create a team' to create a team for Curbside Pickup                          
+   * Navigate to [teams.microsoft.com](teams.microsoft.com) and click 'Join or create a team' to create a team for Curbside Pickup                          
 ![Join or create a team](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/57_2020-06-17%2016_12_09-General%20(RSM%20RVM)%20_%20Microsoft%20Teams.png)
    * In the general channel, click the plus icon                       
 ![Plus icon](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/58_2020-06-17%2016_13_29-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
