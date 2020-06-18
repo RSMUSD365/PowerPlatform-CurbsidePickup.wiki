@@ -155,7 +155,7 @@
 ![Custom website](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/75_2020-06-18%2008_52_22-Power%20Virtual%20Agents%20-%20Channels%20-%20Copy.png)
    * Copy the URL in between the quotes                                     
 ![Copy URL](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/76_2020-06-18%2008_53_19-Power%20Virtual%20Agents%20-%20Channels%20-%20Copy.png)
-   * Navigate back to the 'Curbside Pickup' solution, select 'Order Updated' and click the name to open
+   * Navigate back to the 'Curbside Pickup' solution, select 'Order Updated' and click the name to open              
 ![Open order updated](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/77_2020-06-18%2008_55_38-Power%20Apps.png)
    * Click 'Edit'                                                                    
 ![Edit](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/78_2020-06-18%2008_57_37-Manage%20your%20flows%20_%20Microsoft%20Power%20Automate.png)
