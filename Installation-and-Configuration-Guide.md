@@ -1,14 +1,5 @@
 # Curbside Pickup Installation and Configuration Guide
 
-##### Table Of Contents  
-[1. Install the solution into your environment](#1.-Install-the-solution-into-your-environment) 
-
-[2. Configure connections for flow](#2.-configure-connections-for-flow) 
-
-[Technology](#technology)
-
-[Scenarios](#scenarios)
-
 ## Required Technologies
 * Microsoft Power Apps
 * Microsoft Power BI
