@@ -9,7 +9,7 @@
 
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
-   * Download the [CurbsidePickup_1_6_managed.zip](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsideChatbot_1_0_0_2.zip) file from GitHub
+   * Download the [CurbsidePickup_1_6_managed.zip](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsidePickup_1_6_managed.zip) file from GitHub
    * Navigate to [make.powerapps.com](make.powerapps.com)
    * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
