@@ -178,7 +178,7 @@
 ![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/61_2020-06-17%2016_18_35-.png)
 ![Embedded app](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/62_2020-06-17%2016_20_42-.png)
 ### 6. Test Curbside Pickup Solution
-   * Create a New Sales Order in Dynamics 365 for Sales. Note that the Potential Customer field should have a Contact with an email address and business or mobile phone number 
+   * Create a New Sales Order in Dynamics 365 for Sales. Note that the Potential Customer field must be a Contact with an email address and business or mobile phone number 
    * Ensure contact's email address receives an order confirmation email, and the order shows up under "Received orders" in the Curbside Pickup App 
    * Select the order under "Received orders", pack the order and confirm
    * Ensure contact's email address receives an order is ready for pickup email, and the order shows up under "Packed orders" in the Curbside Pickup App
