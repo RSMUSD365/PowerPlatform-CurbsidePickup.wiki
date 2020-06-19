@@ -177,6 +177,15 @@
    * Search "Curbside Pick-Up App", select the app that was just installed into your environment, and click 'Save'           
 ![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/61_2020-06-17%2016_18_35-.png)
 ![Embedded app](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/62_2020-06-17%2016_20_42-.png)
+### 6. Test Curbside Pickup Solution
+   * Create a New Sales Order in Dynamics 365 for Sales. Note that the Potential Customer field should have a Contact with an email address and business or mobile phone number 
+   * Ensure contacts email address receives an order confirmation email, and the order shows up under "Received orders" in the Curbside Pickup App 
+   * Select the order under "Received orders", pack the order and confirm
+   * Ensure contacts email address receives an order is ready for pickup email, and the order shows up under "Packed orders" in the Curbside Pickup App
+   * Check in with Virtual Agent. After the check in process is completed, ensure that a flow notification is received in Teams informing that the customer has arrived, as well as the order shows up under "Customer has arrived" in the Curbside Pickup App
+   * Note that if the customer is unable to check in with the Virtual Agent, the employee can manually indicate that the customer has arrived by clicking the Arrived button from the "Packed orders" view
+   * Select the order under "Customer has arrived" and click the Delivered button to confirm that the order has been delivered
+   * Ensure that a thank you email is sent to the contacts email address
 
 
 
