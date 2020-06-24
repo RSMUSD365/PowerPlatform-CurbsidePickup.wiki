@@ -10,7 +10,7 @@
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
    * Download the [CurbsidePickup_1_7_managed.zip](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsidePickup_1_7_managed.zip) file from GitHub
-   * Navigate to [make.powerapps.com](make.powerapps.com)
+   * Navigate to [make.powerapps.com](https://make.powerapps.com)
    * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
    * Click 'Choose File'
@@ -24,7 +24,7 @@
    * The import will complete with two warnings. These will be addressed in the next section                   
    ![Close](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/4_2020-06-16%2017_18_11-Window.png)
 ### 2. Configure connections for flow
-   * Navigate to [make.powerapps.com](make.powerapps.com)
+   * Navigate to [make.powerapps.com](https://make.powerapps.com)
    * Click 'Solutions'
    * Select the Curbside Pickup solution
    * Click 'Edit'                                                         
@@ -108,10 +108,10 @@
 ![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/46_2020-06-17%2012_57_21-Window.png)                                                                  
 ### 4. Install Virtual Agent
    * Download the [CurbsideChatbot_1_0_0_2.zip](https://github.com/RSMUSD365/PowerPlatform-CurbsidePickup/blob/master/CurbsideChatbot_1_0_0_2.zip) from GitHub
-   * Navigate to [powerva.microsoft.com](powerva.microsoft.com)
+   * Navigate to [powerva.microsoft.com](https://powerva.microsoft.com)
    * Create a new bot with any name. This will install the required dependencies into your environment          
 ![Create bot](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/47_2020-06-17%2013_31_09-.png)
-   * After the bot is created, navigate to [make.powerapps.com](make.powerapps.com)
+   * After the bot is created, navigate to [make.powerapps.com](https://make.powerapps.com)
    * Click 'Solutions' in the left pane, and then click 'Import' in the top pane        
    ![Solutions / Import](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/1_2020-06-16%2017_00_18-Window.png) 
    * Click 'Choose File'
@@ -166,7 +166,7 @@
    * Click 'Save'                                                             
 ![Save](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/83_2020-06-18%2009_03_41-Edit%20your%20flow%20_%20Power%20Automate.png)
 ### 5. Embed Canvas App in Microsoft Teams
-   * Navigate to [teams.microsoft.com](teams.microsoft.com) and click 'Join or create a team' to create a team for Curbside Pickup                          
+   * Navigate to [teams.microsoft.com](https://teams.microsoft.com) and click 'Join or create a team' to create a team for Curbside Pickup                          
 ![Join or create a team](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/57_2020-06-17%2016_12_09-General%20(RSM%20RVM)%20_%20Microsoft%20Teams.png)
    * In the general channel, click the plus icon                       
 ![Plus icon](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/58_2020-06-17%2016_13_29-General%20(Curbside%20Pickup)%20_%20Microsoft%20Teams.png)
