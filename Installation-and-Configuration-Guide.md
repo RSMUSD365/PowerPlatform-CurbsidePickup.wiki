@@ -146,7 +146,7 @@
    * Click 'Turn on' and ensure that the flow turns on                        
 ![Turn on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/69_2020-06-18%2008_46_39-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
 ![Confirm on](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/70_2020-06-18%2008_47_08-Edit%20your%20flow%20_%20Power%20Automate%20-%20Copy.png)
-   * Navigate to [powerva.microsoft.com](powerva.microsoft.com) and select the 'Curbside Pick Up (US)' bot that was just installed into your environment                                                         
+   * Navigate to [powerva.microsoft.com](https://powerva.microsoft.com) and select the 'Curbside Pick Up (US)' bot that was just installed into your environment                                                         
 ![Select bot](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/71_2020-06-18%2008_49_15-Power%20Virtual%20Agents%20-%20Home%20-%20Copy.png) 
    * Click 'Publish' in the left pane and click 'Publish'                                   
 ![Publish](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CurbsidePickup/master/docs/images/72_2020-06-18%2008_50_25-Power%20Virtual%20Agents%20-%20Publish%20-%20Copy.png)
